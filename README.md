@@ -1,10 +1,11 @@
 # casara-ai-utils
 
-Utilitários de IA do Luiz Casara. Este repositório é um marketplace de plugins do [Claude Code](https://claude.com/claude-code) e guarda também a minha configuração de terminal.
+Utilitários de IA do Luiz Casara. Este repositório é um marketplace de plugins do [Claude Code](https://claude.com/claude-code) e guarda também a minha configuração de terminal e skills para copiar para os projetos.
 
 | Pasta | O que é |
 | --- | --- |
 | [`plugins/`](plugins) | Plugins do Claude Code (abaixo) |
+| [`skills/`](skills/matt-pocock) | Skills do Claude Code para copiar para um projeto (abaixo) |
 | [`terminal/`](terminal) | zsh + Oh My Zsh + Starship + fzf/zoxide/eza/bat + RTK, reproduzível no Windows e no macOS (abaixo) |
 
 ## Terminal (zsh)
@@ -21,6 +22,14 @@ git clone https://github.com/LuizCasara/casara-ai-utils.git ~/casara-ai-utils
 ```
 
 Atalhos, camadas de projeto, decisões e workarounds do Windows: [terminal/README.md](terminal/README.md).
+
+## Skills
+
+| Conjunto | Origem | O que faz |
+| --- | --- | --- |
+| [`matt-pocock`](skills/matt-pocock) | [mattpocock/skills](https://github.com/mattpocock/skills) (MIT) | 14 skills de engenharia, da ideia ao código revisado: entrevista, spec, tarefas, implementação, TDD, revisão, protótipo e arquitetura. Inclui modelos de configuração em português |
+
+Lista das skills, instalação e adaptações: [skills/matt-pocock/README.md](skills/matt-pocock/README.md).
 
 ## Plugins
 
